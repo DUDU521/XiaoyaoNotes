@@ -1,0 +1,24 @@
+{
+  "id": "pitfalls/common-pitfalls",
+  "title": "常见避坑指南",
+  "description": "本章节记录在 OpenClaw 开发过程中常见的坑点以及解决方案。",
+  "source": "@site/docs/pitfalls/common-pitfalls.md",
+  "sourceDirName": "pitfalls",
+  "slug": "/pitfalls/common-pitfalls",
+  "permalink": "/XiaoyaoNotes/docs/pitfalls/common-pitfalls",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DUDU521/XiaoyaoNotes/tree/main/docs/pitfalls/common-pitfalls.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Congratulations!",
+    "permalink": "/XiaoyaoNotes/docs/tutorial-basics/congratulations"
+  },
+  "next": {
+    "title": "代码示例",
+    "permalink": "/XiaoyaoNotes/docs/code/examples"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "code/examples",
+  "title": "代码示例",
+  "description": "本章节收录 OpenClaw 开发过程中常用的代码片段，帮助快速上手。",
+  "source": "@site/docs/code/examples.md",
+  "sourceDirName": "code",
+  "slug": "/code/examples",
+  "permalink": "/XiaoyaoNotes/docs/code/examples",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/DUDU521/XiaoyaoNotes/tree/main/docs/code/examples.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "常见避坑指南",
+    "permalink": "/XiaoyaoNotes/docs/pitfalls/common-pitfalls"
+  }
+}
